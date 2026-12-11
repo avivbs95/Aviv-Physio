@@ -99,7 +99,6 @@
   .nav { display: flex; align-items: center; gap: 28px; font-size: 16px; }
   .nav a { text-decoration: none; color: var(--steel); }
   .nav a:hover { color: var(--ink); }
-  .nav .nav-phone { color: var(--ink); font-weight: 600; }
 
   /* ---------- Hero ---------- */
   .hero { background: var(--paper); border-bottom: 1px solid var(--line); overflow: hidden; }
@@ -186,7 +185,7 @@
   .mobile-bar { display: none; }
 
   @media (max-width: 900px) {
-    .nav a:not(.nav-phone) { display: none; }
+    .nav { display: none; }
     .hero .wrap { grid-template-columns: 1fr; padding-block: 44px 40px; gap: 36px; }
     .gauge { max-width: 380px; }
     .treatment { grid-template-columns: 1fr; gap: 8px; padding-block: 26px; }
@@ -245,7 +244,6 @@
       <a href="#treatments">תחומי טיפול</a>
       <a href="#about">אודות</a>
       <a href="#faq">שאלות נפוצות</a>
-      <a class="nav-phone" href="tel:+972502888140"><span class="ltr">050-2888140</span></a>
     </nav>
   </div>
 </header>
