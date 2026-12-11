@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אביב פיזיותרפיה | אביב בן סירא, פיזיותרפיסט בירושלים</title>
+<meta name="description" content="פיזיותרפיה בירושלים, בקליניקה או בביקור בית. שיקום אחרי פציעות וניתוחים, פציעות ספורט, כאבים, גיל שלישי וסחרחורות. אביב בן סירא, פיזיותרפיסט בעל תואר שני.">
+<meta property="og:title" content="אביב פיזיותרפיה | ירושלים">
+<meta property="og:description" content="פיזיותרפיה מדויקת וליווי אישי, בקליניקה או בביקור בית בירושלים.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#12263A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312263A'/%3E%3Cpath d='M7 24H26' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M7 24L19 8' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M15 24A8 8 0 0 0 11.8 17.6' stroke='%2337C487' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-hebrew@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-hebrew@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-hebrew@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-hebrew@5/700.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physiotherapy",
+  "name": "אביב פיזיותרפיה",
+  "description": "פיזיותרפיה בקליניקה ובביקורי בית בירושלים: שיקום אורטופדי, פציעות ספורט, גיל שלישי ושיקום וסטיבולרי.",
+  "telephone": "+972-50-288-8140",
+  "areaServed": "ירושלים",
+  "founder": { "@type": "Person", "name": "אביב בן סירא", "jobTitle": "פיזיותרפיסט" }
+}
+</script>
+
+<style>
+  :root {
+    --ink: #12263A;
+    --ink-2: #1E3A55;
+    --paper: #F2F5F7;
+    --white: #FFFFFF;
+    --steel: #56687A;
+    --line: #D3DCE3;
+    --green: #13774E;
+    --green-hover: #0F6442;
+    --green-soft: #DDEFE6;
+    --green-bright: #37C487;
+
+    --font: "IBM Plex Sans Hebrew", "Arial Hebrew", Arial, sans-serif;
+    --wrap: 1120px;
+    --gutter: clamp(20px, 5vw, 40px);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--white);
+  }
+  h1, h2, h3, p, ul, dl, dd { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--green-bright); outline-offset: 3px; border-radius: 4px; }
+
+  .wrap { max-width: var(--wrap); margin-inline: auto; padding-inline: var(--gutter); }
+  .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+  .skip {
+    position: absolute; inset-inline-start: 12px; top: -60px;
+    background: var(--ink); color: var(--white); padding: 10px 16px; border-radius: 8px; z-index: 50;
+  }
+  .skip:focus { top: 12px; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 54px; padding: 0 26px;
+    font: 600 17px/1 var(--font);
+    text-decoration: none; border-radius: 10px;
+    border: 1.5px solid transparent;
+    transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .btn-primary { background: var(--green); color: var(--white); }
+  .btn-primary:hover { background: var(--green-hover); }
+  .btn-outline { border-color: var(--ink); color: var(--ink); background: transparent; }
+  .btn-outline:hover { background: var(--ink); color: var(--white); }
+  .btn-light { border-color: rgba(255,255,255,.55); color: var(--white); }
+  .btn-light:hover { background: var(--white); color: var(--ink); }
+
+  /* ---------- Header ---------- */
+  .site-header { border-bottom: 1px solid var(--line); background: var(--white); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 24px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand svg { width: 38px; height: 38px; flex: none; }
+  .brand-name { font-size: 21px; line-height: 1.1; font-weight: 400; letter-spacing: -.01em; }
+  .brand-name b { font-weight: 700; }
+  .nav { display: flex; align-items: center; gap: 28px; font-size: 16px; }
+  .nav a { text-decoration: none; color: var(--steel); }
+  .nav a:hover { color: var(--ink); }
+  .nav .nav-phone { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Hero ---------- */
+  .hero { background: var(--paper); border-bottom: 1px solid var(--line); overflow: hidden; }
+  .hero .wrap {
+    display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 48px;
+    padding-block: 72px 64px;
+  }
+  .hero h1 {
+    font-size: clamp(36px, 5.2vw, 56px); line-height: 1.12; font-weight: 600; letter-spacing: -.02em;
+    max-width: 14em; text-wrap: balance;
+  }
+  .hero-lead { margin-top: 22px; font-size: 20px; line-height: 1.6; color: var(--ink-2); max-width: 34em; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 34px; font-size: 16px; color: var(--ink-2); }
+  .facts li { display: flex; align-items: center; gap: 8px; }
+  .facts svg { width: 18px; height: 18px; flex: none; color: var(--green); }
+
+  .gauge { width: 100%; max-width: 500px; justify-self: center; }
+  .gauge svg { width: 100%; height: auto; display: block; overflow: visible; }
+
+  /* ---------- Sections ---------- */
+  .section { padding-block: 96px; }
+  .section + .section { border-top: 1px solid var(--line); }
+  .section h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -.015em; }
+  .section-intro { margin-top: 14px; color: var(--steel); max-width: 36em; }
+
+  /* Treatments: ruled list */
+  .treatments { margin-top: 48px; border-top: 1.5px solid var(--ink); }
+  .treatment {
+    display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: 16px 48px;
+    padding-block: 30px; border-bottom: 1px solid var(--line);
+  }
+  .treatment h3 { font-size: 22px; line-height: 1.3; font-weight: 600; }
+  .treatment h3 small { display: block; margin-top: 4px; font-size: 15px; font-weight: 400; color: var(--steel); }
+  .treatment p { color: var(--ink-2); max-width: 40em; }
+
+  /* How I work */
+  .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 40px; margin-top: 56px; }
+  .principle { border-top: 3px solid var(--green); padding-top: 20px; }
+  .principle h3 { font-size: 20px; line-height: 1.35; font-weight: 600; }
+  .principle p { margin-top: 8px; font-size: 17px; color: var(--steel); }
+
+  /* About */
+  .about { background: var(--paper); }
+  .about .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: start; }
+  .about-text p { margin-top: 18px; max-width: 34em; color: var(--ink-2); }
+  .about-text p:first-of-type { margin-top: 24px; }
+  .creds { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 8px 28px; }
+  .creds li { display: flex; gap: 14px; align-items: baseline; padding-block: 18px; border-bottom: 1px solid var(--line); }
+  .creds li:last-child { border-bottom: 0; }
+  .creds svg { width: 18px; height: 18px; flex: none; color: var(--green); transform: translateY(3px); }
+  .creds strong { display: block; font-weight: 600; }
+  .creds span { display: block; font-size: 15px; color: var(--steel); }
+
+  /* FAQ */
+  .faq { margin-top: 40px; max-width: 820px; border-top: 1.5px solid var(--ink); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    padding-block: 24px; font-size: 20px; font-weight: 600;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary .pm { position: relative; width: 18px; height: 18px; flex: none; }
+  .faq summary .pm::before, .faq summary .pm::after {
+    content: ""; position: absolute; inset-inline-start: 0; top: 8px; width: 18px; height: 2px; background: var(--ink);
+    transition: transform .2s ease;
+  }
+  .faq summary .pm::after { transform: rotate(90deg); }
+  .faq details[open] .pm::after { transform: rotate(0deg); }
+  .faq details p { padding-bottom: 26px; max-width: 40em; color: var(--ink-2); }
+
+  /* Closing CTA */
+  .cta { background: var(--ink); color: var(--white); }
+  .cta .wrap { display: flex; align-items: center; justify-content: space-between; gap: 40px; padding-block: 80px; flex-wrap: wrap; }
+  .cta h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -.015em; }
+  .cta p { margin-top: 10px; color: #C3CFDA; max-width: 30em; }
+  .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  .site-footer { background: var(--ink); color: #94A6B7; font-size: 15px; border-top: 1px solid #22394F; }
+  .site-footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-block: 26px; }
+
+  /* Mobile contact bar */
+  .mobile-bar { display: none; }
+
+  @media (max-width: 900px) {
+    .nav a:not(.nav-phone) { display: none; }
+    .hero .wrap { grid-template-columns: 1fr; padding-block: 44px 40px; gap: 36px; }
+    .gauge { max-width: 380px; }
+    .treatment { grid-template-columns: 1fr; gap: 8px; padding-block: 26px; }
+    .principles { grid-template-columns: 1fr 1fr; gap: 36px 28px; }
+    .about .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .section { padding-block: 72px; }
+  }
+  @media (max-width: 600px) {
+    body { font-size: 17px; padding-bottom: 76px; }
+    .nav { display: none; }
+    .site-header .wrap { height: 66px; }
+    .hero-lead { font-size: 18px; }
+    .hero-actions .btn { flex: 1 1 100%; }
+    .principles { grid-template-columns: 1fr; }
+    .faq summary { font-size: 18px; }
+    .gauge { max-width: 300px; }
+    .cta-actions .btn { flex: 1 1 100%; }
+    .cta-actions { width: 100%; }
+    .mobile-bar {
+      display: grid; grid-template-columns: 1.4fr 1fr; gap: 8px;
+      position: fixed; inset-inline: 0; bottom: 0; z-index: 40;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(255,255,255,.96); border-top: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    .mobile-bar .btn { min-height: 50px; padding: 0 12px; font-size: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<!-- Reusable icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="אביב פיזיותרפיה, לראש העמוד">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="7" fill="#12263A"/>
+        <path d="M7 24H26" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M7 24L19 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M15 24A8 8 0 0 0 11.8 17.6" stroke="#37C487" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name"><b>אביב</b> פיזיותרפיה</span>
+    </a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a href="#treatments">תחומי טיפול</a>
+      <a href="#about">אודות</a>
+      <a href="#faq">שאלות נפוצות</a>
+      <a class="nav-phone" href="tel:+972502888140"><span class="ltr">050-2888140</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>פיזיותרפיה מדויקת וליווי אישי עד החזרה לתנועה</h1>
+        <p class="hero-lead">אביב בן סירא, פיזיותרפיסט בעל תואר שני. שיקום אחרי פציעות וניתוחים, פציעות ספורט, כאבים, גיל שלישי וסחרחורות. בקליניקה בירושלים או בביקור בית.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/972502888140?text=%D7%94%D7%99%D7%99%20%D7%90%D7%91%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-chat"/></svg>קביעת תור בוואטסאפ
+          </a>
+          <a class="btn btn-outline" href="tel:+972502888140">
+            <svg aria-hidden="true"><use href="#i-phone"/></svg><span class="ltr">050-2888140</span>
+          </a>
+        </div>
+        <ul class="facts">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>החזר חלקי מכללית מושלם</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>החזרים מביטוחים פרטיים</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>ביקורי בית בירושלים</li>
+        </ul>
+      </div>
+
+      <div class="gauge" aria-hidden="true">
+        <svg id="gauge" viewBox="0 0 480 266" direction="ltr">
+          <path id="sector" fill="#DDEFE6" d=""/>
+          <g id="ticks"></g>
+          <g id="labels" font-family="IBM Plex Sans Hebrew, Arial, sans-serif" font-size="14" fill="#56687A" text-anchor="middle"></g>
+          <line x1="240" y1="240" x2="402" y2="240" stroke="#12263A" stroke-width="5" stroke-linecap="round"/>
+          <g id="arm">
+            <line x1="240" y1="240" x2="402" y2="240" stroke="#13774E" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <circle cx="240" cy="240" r="11" fill="#12263A"/>
+          <circle cx="240" cy="240" r="4" fill="#FFFFFF"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="treatments">
+    <div class="wrap">
+      <h2>תחומי טיפול</h2>
+      <p class="section-intro">כל התחומים זמינים בקליניקה ובביקור בית.</p>
+      <div class="treatments">
+        <article class="treatment">
+          <h3>שיקום אחרי פציעות וניתוחים<small>שיקום אורטופדי</small></h3>
+          <p>אחרי החלפת מפרק ברך או ירך, שחזור רצועה, ניתוחי כתף ושברים. בונים מחדש טווח תנועה, כוח ותפקוד יומיומי, בהדרגה ובהתאם להנחיות הרופא המנתח.</p>
+        </article>
+        <article class="treatment">
+          <h3>פציעות ספורט<small>חזרה לאימונים ולתחרות</small></h3>
+          <p>נקעים, פציעות שריר וגיד וכאבים שנובעים מעומס. השיקום מכוון למטרה שלך: לחזור לאימונים ולתחרויות בצורה בטוחה ולהפחית את הסיכון לפציעה חוזרת.</p>
+        </article>
+        <article class="treatment">
+          <h3>כאבי גב, צוואר ומפרקים<small>כאב חד או ממושך</small></h3>
+          <p>בדיקה מסודרת של מקור הכאב, טיפול ידני ותרגול מותאם, כדי להקל על הכאב ולחזור לפעילות רגילה בבית, בעבודה ובספורט.</p>
+        </article>
+        <article class="treatment">
+          <h3>סחרחורות ושיווי משקל<small>שיקום וסטיבולרי</small></h3>
+          <p>סחרחורת שמופיעה בשינוי תנוחה, ורטיגו וחוסר יציבות. בירור מקור הסחרחורת, תמרוני מיקום כשהם מתאימים, ותרגילים לייצוב המבט ולשיפור שיווי המשקל.</p>
+        </article>
+        <article class="treatment">
+          <h3>גיל שלישי<small>עצמאות ומניעת נפילות</small></h3>
+          <p>חיזוק, שיווי משקל ושיפור ההליכה, כדי לשמור על עצמאות ועל ביטחון בתנועה. אפשר לקבל את הטיפול בבית, בסביבה המוכרת.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="approach">
+    <div class="wrap">
+      <h2>איך אני עובד</h2>
+      <div class="principles">
+        <div class="principle">
+          <h3>תוכנית מותאמת אישית</h3>
+          <p>התוכנית נבנית לפי הבדיקה, המטרות והשגרה שלך, ומתעדכנת לפי ההתקדמות.</p>
+        </div>
+        <div class="principle">
+          <h3>ליווי לאורך כל הדרך</h3>
+          <p>יחס אישי מהטיפול הראשון ועד הסוף, עם אותו מטפל שמכיר אותך ואת התהליך.</p>
+        </div>
+        <div class="principle">
+          <h3>זמינות גבוהה</h3>
+          <p>תיאום מהיר של תורים, בקליניקה או בביקור בית, וזמינות לשאלות בוואטסאפ בין הטיפולים.</p>
+        </div>
+        <div class="principle">
+          <h3>מדידה ומעקב</h3>
+          <p>מדידה של טווחי תנועה, כוח ושיווי משקל, כדי לראות את ההתקדמות בצורה ברורה.</p>
+        </div>
+        <div class="principle">
+          <h3>תרגול לבית</h3>
+          <p>תוכנית תרגילים ברורה ופשוטה, כדי שההתקדמות תימשך גם בין המפגשים.</p>
+        </div>
+        <div class="principle">
+          <h3>טיפול מבוסס מחקר</h3>
+          <p>שיטות טיפול שנבדקו במחקר, מתוך הכשרה אקדמית של תואר ראשון ושני בפיזיותרפיה.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="wrap">
+      <div class="about-text">
+        <h2>נעים להכיר</h2>
+        <p>אני אביב בן סירא, פיזיותרפיסט ומטפל בירושלים, בקליניקה ובביקורי בית.</p>
+        <p>טיפול טוב מתחיל בהקשבה ובבדיקה יסודית, וממשיך בתוכנית ברורה שמתאימה בדיוק לך. חשוב לי שתבין מה קורה בגוף, תדע מה לעשות בין הטיפולים ותרגיש את ההתקדמות.</p>
+        <p>אני מלווה כל מטופל באופן אישי לאורך כל התהליך, עד שהוא חוזר לעשות את מה שחשוב לו.</p>
+      </div>
+      <ul class="creds">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>תואר שני בפיזיותרפיה</strong></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>תואר ראשון בפיזיותרפיה</strong></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>הכשרה בשיקום וסטיבולרי</strong><span>טיפול בסחרחורות ובבעיות שיווי משקל</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <h2>שאלות נפוצות</h2>
+      <div class="faq">
+        <details>
+          <summary>צריך הפניה מרופא?<span class="pm" aria-hidden="true"></span></summary>
+          <p>לטיפול פרטי לא צריך הפניה. כדי לקבל החזר מהקופה או מהביטוח בדרך כלל נדרשת הפניה מרופא, ולכן כדאי לבדוק את התנאים מראש.</p>
+        </details>
+        <details>
+          <summary>אפשר לקבל החזר על הטיפולים?<span class="pm" aria-hidden="true"></span></summary>
+          <p>כן. ניתן לקבל החזר חלקי דרך כללית מושלם ודרך ביטוחים פרטיים, לפי התנאים של הביטוח שלכם. תקבלו קבלה מסודרת להגשה.</p>
+        </details>
+        <details>
+          <summary>איפה מתקיים הטיפול?<span class="pm" aria-hidden="true"></span></summary>
+          <p>בקליניקה בירושלים, או בביקור בית בירושלים. ביקור בית מתאים במיוחד אחרי ניתוח, בגיל השלישי או כשקשה לצאת מהבית. את כתובת הקליניקה תקבלו בעת קביעת התור.</p>
+        </details>
+        <details>
+          <summary>כמה טיפולים אצטרך?<span class="pm" aria-hidden="true"></span></summary>
+          <p>זה תלוי בבעיה ובמטרות שלך. אחרי ההערכה נקבע יחד תוכנית ויעדים, ונעדכן אותם לפי ההתקדמות.</p>
+        </details>
+        <details>
+          <summary>מה כדאי להביא לטיפול?<span class="pm" aria-hidden="true"></span></summary>
+          <p>בגדים נוחים שמאפשרים תנועה, ומסמכים רפואיים רלוונטיים, כמו הפניה, סיכום ניתוח או תוצאות של בדיקות הדמיה.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div>
+      <h2 id="cta-title">רוצים לקבוע תור?</h2>
+      <p>שלחו הודעה בוואטסאפ או התקשרו, ונתאם טיפול בקליניקה או בבית.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href="https://wa.me/972502888140?text=%D7%94%D7%99%D7%99%20%D7%90%D7%91%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-chat"/></svg>קביעת תור בוואטסאפ
+      </a>
+      <a class="btn btn-light" href="tel:+972502888140">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg><span class="ltr">050-2888140</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>אביב פיזיותרפיה, אביב בן סירא</span>
+    <span>ירושלים, בקליניקה ובביקורי בית</span>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="https://wa.me/972502888140?text=%D7%94%D7%99%D7%99%20%D7%90%D7%91%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8" target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="#i-chat"/></svg>וואטסאפ
+  </a>
+  <a class="btn btn-outline" href="tel:+972502888140">
+    <svg aria-hidden="true"><use href="#i-phone"/></svg>חיוג
+  </a>
+</div>
+
+<script>
+  // Range-of-motion dial in the hero: scale ticks + a moving arm that sweeps once on load.
+  (function () {
+    var NS = "http://www.w3.org/2000/svg";
+    var cx = 240, cy = 240, R = 190, TARGET = 125;
+    var ticks = document.getElementById("ticks");
+    var labels = document.getElementById("labels");
+    var arm = document.getElementById("arm");
+    var sector = document.getElementById("sector");
+    if (!ticks) return;
+
+    function pt(r, deg) {
+      var a = deg * Math.PI / 180;
+      return [cx + r * Math.cos(a), cy - r * Math.sin(a)];
+    }
+
+    for (var d = 0; d <= 180; d += 5) {
+      var len = d % 30 === 0 ? 20 : (d % 10 === 0 ? 12 : 7);
+      var p1 = pt(R, d), p2 = pt(R - len, d);
+      var l = document.createElementNS(NS, "line");
+      l.setAttribute("x1", p1[0].toFixed(2)); l.setAttribute("y1", p1[1].toFixed(2));
+      l.setAttribute("x2", p2[0].toFixed(2)); l.setAttribute("y2", p2[1].toFixed(2));
+      l.setAttribute("stroke", d % 30 === 0 ? "#12263A" : "#9AAAB8");
+      l.setAttribute("stroke-width", d % 30 === 0 ? "2.2" : "1.3");
+      ticks.appendChild(l);
+      if (d % 30 === 0) {
+        var t = document.createElementNS(NS, "text"), lp = pt(R + 24, d);
+        t.setAttribute("x", lp[0].toFixed(2)); t.setAttribute("y", (lp[1] + 5).toFixed(2));
+        t.textContent = d + "°";
+        labels.appendChild(t);
+      }
+    }
+
+    var r0 = 145;
+    function draw(deg) {
+      arm.setAttribute("transform", "rotate(" + (-deg).toFixed(2) + " " + cx + " " + cy + ")");
+      var e = pt(r0, deg);
+      sector.setAttribute("d", "M" + cx + " " + cy + " L" + (cx + r0) + " " + cy +
+        " A" + r0 + " " + r0 + " 0 0 0 " + e[0].toFixed(2) + " " + e[1].toFixed(2) + " Z");
+    }
+
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) { draw(TARGET); return; }
+    draw(0);
+    var start = null, DUR = 1700;
+    function step(ts) {
+      if (start === null) start = ts;
+      var k = Math.min(1, (ts - start) / DUR);
+      var eased = 1 - Math.pow(1 - k, 3);
+      draw(TARGET * eased);
+      if (k < 1) requestAnimationFrame(step);
+    }
+    setTimeout(function () { requestAnimationFrame(step); }, 350);
+  })();
+</script>
+</body>
+</html>
